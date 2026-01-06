@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Safe Spend",
+    "slug": "safe-spend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/safespend.png",
+    "splash": {
+       "image": "./assets/images/safespend.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["/*"],
+    "plugins": [ "expo-asset"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.safespend.app"
+    },
+    "android": {
+      "package": "com.safespend.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/safespend.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [],
+      "allowBackup": false
+    },
+    "scheme": "safespend",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    },
+    "newArchEnabled": true
+  }
+}
